@@ -1,16 +1,125 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# ✅ **FINAL README.md**
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# 🚀 MERN Full Stack CRUD Application
 
-## React Compiler
+This is a **MERN Full Stack Project** where users can **Create, Read, Update, and Delete (CRUD)** data such as **name, email, and age**.  
+The **frontend** is built using **React.js**, and the **backend** uses **Node.js + Express.js** with REST APIs.  
+MongoDB is used as the database to store all user information efficiently.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🔗 Project Links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🟢 GitHub Repository  
+**https://github.com/Abhi20052025/Mern-Full-Stack-Project.git**
+
+### 🌐 Live Server (GitHub Pages)  
+👉 **https://abhi20052025.github.io/Mern-Full-Stack-Project/**
+
+### 💻 Localhost (Frontend React App)  
+👉 **http://localhost:5173/**
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js  
+- Axios  
+- Vite  
+- CSS  
+
+### Backend
+- Node.js  
+- Express.js  
+- MongoDB (via Mongoose)
+
+---
+
+## 📦 Features
+
+✔ Add new users  
+✔ Display all users  
+✔ Edit/update user details  
+✔ Delete users  
+✔ REST API integration  
+✔ Fully responsive UI  
+
+---
+
+## 🚀 How to Run This Project Locally
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Abhi20052025/Mern-Full-Stack-Project.git
+cd Mern-Full-Stack-Project
+````
+
+---
+
+## 🔧 Backend Setup (Node + Express)
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+Backend runs on:
+
+```
+http://localhost:3000/
+```
+
+---
+
+## 🎨 Frontend Setup (React + Vite)
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs on:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 🌐 Deployment (GitHub Pages for Frontend)
+
+1. Inside `frontend/package.json`, add:
+
+```json
+"homepage": "https://abhi20052025.github.io/Mern-Full-Stack-Project",
+```
+
+2. Add deploy scripts:
+
+```json
+"predeploy": "npm run build",
+"deploy": "gh-pages -d dist"
+```
+
+3. Publish:
+
+```bash
+npm run deploy
+```
+
+Your live site will be available at:
+👉 **[https://abhi20052025.github.io/Mern-Full-Stack-Project/](https://abhi20052025.github.io/Mern-Full-Stack-Project/)**
+
+---
+
+## 👨‍💻 Author
+
+**Abhishek **
+GitHub: [https://github.com/Abhi20052025](https://github.com/Abhi20052025)
+
+---
